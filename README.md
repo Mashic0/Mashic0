@@ -107,7 +107,7 @@ I enjoy solving real-world problems through code, learning new technologies and 
 
 ## 🚀 Featured Projects
 
-### 📱 WhatSticker | WhatsApp Sticker Creator
+### 🏷️ StickerLab | WhatsApp Sticker Creator
 
 **Android Development · Independent Project**
 
@@ -119,7 +119,7 @@ The project focuses on providing an intuitive sticker creation experience, suppo
 
 **Technologies used:**
 
-`Kotlin` `Jetpack Compose` `Material 3` `Room` `DataStore` `Android SDK` `MVVM` `Clean Architecture`
+`Kotlin` `Jetpack Compose` `Material 3` `Room` `DataStore` `Android SDK` `MVVM` `Clean Architecture` `SDD`
 
 **My contributions:**
 
